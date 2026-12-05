@@ -1,0 +1,12 @@
+
+- The saved dataset has **140 versions, 74 base models**, and 156 raw columns.
+  The feature matrix has **19 engineered predictors** before one-hot encoding.
+- Development uses **123 rows**; the future-release test uses **17 rows / 15 base models**, starting **2026-08-20**.
+- **Random forest** has the lowest average primary validation RMSE. The independently selected winners are **11: Random forest, 23: RBF SVR, 37: Random forest, 51: Random forest, 73: Random forest**.
+- Selected-model test RMSE is **11.45 ± 1.37 percentage points** (mean ± SD over five full repeats).
+  Mean test MAE is **9.29 points**. The training-mean baseline RMSE is **27.52 points**.
+- Baseline minus selected-model mean RMSE is **16.07 points**. The selected pipeline beats the training-mean baseline on average, but practical usefulness still depends on whether this error is small enough to change evaluation priorities.
+- The best-per-seed primary validation RMSE is on average **0.26 points lower** than the metadata-only counterpart.
+  This is a tuned validation comparison, not a causal estimate of the value of AA or a fresh test comparison.
+- Top permutation features: **reasoning_effort, aa_agentic, log_max_output_tokens**. Top mean-absolute-SHAP features: **reasoning_effort, aa_intelligence, aa_coding**.
+- Local example **GLM-5.3-Flash (max)**: reference **0.212** → prediction **0.356**; observed **0.210**.

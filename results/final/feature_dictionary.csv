@@ -1,0 +1,20 @@
+Feature,Type,Missing_rows
+release_day,continuous / multivariate imputation,0
+knowledge_lag_days,continuous / multivariate imputation,85
+log_context_tokens,continuous / multivariate imputation,0
+log_max_output_tokens,continuous / multivariate imputation,0
+log_input_price_per_million,continuous / multivariate imputation,0
+log_output_price_per_million,continuous / multivariate imputation,0
+aa_intelligence,continuous / multivariate imputation,6
+aa_coding,continuous / multivariate imputation,45
+aa_agentic,continuous / multivariate imputation,66
+reasoning_effort,ordinal or deterministic numeric,0
+reasoning_unknown,ordinal or deterministic numeric,0
+log_named_thinking_budget,ordinal or deterministic numeric,0
+named_budget_present,ordinal or deterministic numeric,0
+pro_qualifier,ordinal or deterministic numeric,0
+developer,categorical,0
+access,categorical,1
+modality,categorical,0
+reasoning_mandatory,categorical,5
+thinking_mode,categorical,0

@@ -1,0 +1,6 @@
+seed,algorithm,validation_rmse,best_params
+11,Random forest,0.1017406606163115,"{""model__max_depth"": null, ""model__max_features"": 0.5, ""model__min_samples_leaf"": 1}"
+23,RBF SVR,0.10179685212701557,"{""model__C"": 1, ""model__epsilon"": 0.01, ""model__gamma"": 0.01}"
+37,Random forest,0.10548650854352239,"{""model__max_depth"": null, ""model__max_features"": 0.5, ""model__min_samples_leaf"": 1}"
+51,Random forest,0.11150502507356819,"{""model__max_depth"": null, ""model__max_features"": 1.0, ""model__min_samples_leaf"": 1}"
+73,Random forest,0.10503117584840037,"{""model__max_depth"": null, ""model__max_features"": 0.5, ""model__min_samples_leaf"": 1}"

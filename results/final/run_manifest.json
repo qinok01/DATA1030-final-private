@@ -1,0 +1,97 @@
+{
+  "prepared_date": "2026-12-04",
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.0",
+    "shap": "0.52.0",
+    "joblib": "1.6.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.3.0"
+  },
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    73
+  ],
+  "test_start": "2026-08-20",
+  "data_sha256": {
+    ".gitkeep": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "chess_v2_model_versions.csv": "c790e6d2609fcc8828a883542efeca04de9df9855029ec8a1869b9e6ea7aa126",
+    "chess_v2_model_versions_description.txt": "7ccade7de8f42c7277854253ba96a68ebfb696d22a3bcba29137889ae3944d8a",
+    "raw_ml_models.csv": "39b04fe12c7c605bcd0cf5df4f18e7f26c9e956079330cddb9a6fb72fd2f9c10",
+    "raw_model_versions.csv": "47599f09f9c5ee655b0dfe632f9878a24f994c5ad62dbf94c3ac742b7d31275e",
+    "raw_openrouter_models.json": "2530c1c910783cfcde1e9eb349c70ebcb3877797bbf7bc1b622001fe0158bf29",
+    "raw_runs.csv": "b2d182bebe563d17caee17576939be246190303388dcf91d8105f166fdfd6acb",
+    "raw_tasks.csv": "2b26853557a8400f5b99b12eb59e815d5f85fe6c3f1bc2b651a50620679e49ca",
+    "reduced.csv": "6a65a75daaa1f6d9b36b599f6e22f9cd1c052a2f031ba5fdd5b0056436ce8aff"
+  },
+  "primary_features": [
+    "release_day",
+    "knowledge_lag_days",
+    "log_context_tokens",
+    "log_max_output_tokens",
+    "log_input_price_per_million",
+    "log_output_price_per_million",
+    "aa_intelligence",
+    "aa_coding",
+    "aa_agentic",
+    "reasoning_effort",
+    "reasoning_unknown",
+    "log_named_thinking_budget",
+    "named_budget_present",
+    "pro_qualifier",
+    "developer",
+    "access",
+    "modality",
+    "reasoning_mandatory",
+    "thinking_mode"
+  ],
+  "metadata_only_excludes": [
+    "aa_intelligence",
+    "aa_coding",
+    "aa_agentic"
+  ],
+  "test_rows": 17,
+  "test_base_models": 15,
+  "snapshot": "2026-10-22T23:58:13.980395+00:00",
+  "reference_seed": 11,
+  "selected_models": [
+    {
+      "seed": 11,
+      "algorithm": "Random forest",
+      "validation_rmse": 0.1017406606163115,
+      "best_params": "{\"model__max_depth\": null, \"model__max_features\": 0.5, \"model__min_samples_leaf\": 1}"
+    },
+    {
+      "seed": 23,
+      "algorithm": "RBF SVR",
+      "validation_rmse": 0.10179685212701557,
+      "best_params": "{\"model__C\": 1, \"model__epsilon\": 0.01, \"model__gamma\": 0.01}"
+    },
+    {
+      "seed": 37,
+      "algorithm": "Random forest",
+      "validation_rmse": 0.10548650854352239,
+      "best_params": "{\"model__max_depth\": null, \"model__max_features\": 0.5, \"model__min_samples_leaf\": 1}"
+    },
+    {
+      "seed": 51,
+      "algorithm": "Random forest",
+      "validation_rmse": 0.11150502507356819,
+      "best_params": "{\"model__max_depth\": null, \"model__max_features\": 1.0, \"model__min_samples_leaf\": 1}"
+    },
+    {
+      "seed": 73,
+      "algorithm": "Random forest",
+      "validation_rmse": 0.10503117584840037,
+      "best_params": "{\"model__max_depth\": null, \"model__max_features\": 0.5, \"model__min_samples_leaf\": 1}"
+    }
+  ]
+}

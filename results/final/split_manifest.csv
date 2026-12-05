@@ -1,0 +1,141 @@
+epoch_version_record_id,epoch_base_model_record_id,model_version_name,release_date,split
+rec036MTI79gHptdS,recZn2XRV7sMv2lNf,DeepSeek V4.1 Flash (max),2026-09-09,test
+rec03Sd9RyjW8addV,recc04Qlg90uX2QTk,GPT-5.4 (none),2026-03-05,development
+rec05p2RR7n0llFAZ,recvun5BslN93mFpI,Claude Sonnet 4.5 (no thinking),2025-09-29,development
+rec07gqVYKA6tT4Xa,recOfLgPTgY2VqxXC,Gemini 4 Argon (high),2026-09-30,test
+rec14kiooAkXuzRAM,recvUW4EcyS8SgYSL,Qwen3.7 Max,2026-05-19,development
+rec1Di0dUzXXdXSIo,recJJf6onc8NJGTF5,GPT-5.5 (xhigh),2026-04-23,development
+rec1S0hJnlmkLPvue,recNUqaQYYIpeygmb,DeepSeek V4 Flash 0731 (max),2026-07-31,development
+rec1VNClmAYcfuJB1,recc04Qlg90uX2QTk,GPT-5.4 (high),2026-03-05,development
+rec1bg956ZXva9HSg,recRkQQ2rOP37YXOS,GPT-5 mini (medium),2025-08-07,development
+rec1vqaBWfSee7DAq,recAS3ypU1hnGIJdS,Gemini 3.6 Flash (high),2026-07-21,development
+rec2AjsSR1cplnt6N,recrMNE4DN4CCoZgi,DeepSeek V4 Pro 0813 (max),2026-08-13,development
+rec2gRcab4Wb7LWCZ,rec0RhnyaouUVW4Xg,Grok 4.6 (high),2026-08-12,development
+rec38JBpZgBi3Z936,recvun5BslN93mFpI,Claude Sonnet 4.5 (59k thinking),2025-09-29,development
+rec5ND2HPSuR5XTFF,rec8ip9OSoL6vMQZn,Gemini 3.7 Flash (high),2026-08-13,development
+rec5dJC7ZhHx7p2fQ,rec8CC7VC8oaaaBKA,GPT-5.4 mini (high),2026-03-17,development
+rec672kCvYVtLwfma,recEJEIoGhguhDaCk,o4-mini (high),2025-04-16,development
+rec6f334Lqr6hU0cW,rec0RhnyaouUVW4Xg,Grok 4.6 (xhigh),2026-08-12,development
+rec6hKfyZjJLEQqBU,recpVxsCKXTJDNLYH,Grok 4.5 (high),2026-07-08,development
+rec6wG0tECoXN43oR,reclEf6yOdAffYdo3,MiniMax M3 (no thinking),2026-06-01,development
+rec7b70ekDKRFwE7T,recdE3gPjD64fDm9F,GPT-5 (low),2025-08-07,development
+rec7jTFhqrDGSq3wi,recoEKXj7C00KEjN0,Kimi K3 (Max),2026-07-16,development
+rec8dTUcQ9haLXu1f,recXSfiUEs16exaD2,Muse Spark 1.3 (xhigh),2026-09-02,test
+rec93vCL0bSTzlU32,recdE3gPjD64fDm9F,GPT-5 (minimal),2025-08-07,development
+rec9FxEDLTcw5t1Hh,recrqbqlcpyi5o3Wk,o3 (high),2025-04-16,development
+recCCXPHSamCTlphs,recAS3ypU1hnGIJdS,Gemini 3.6 Flash (minimal),2026-07-21,development
+recCIZM18xgZ9Gwkr,recyVOjWjKQJ5cH0u,Claude Sonnet 4.6 (max),2026-02-17,development
+recCTd9MeInSIGEZe,rec9HTrex4YERYxsb,GPT-5.2 (high),2025-12-11,development
+recCg8zKfkc90guzk,recWtHHTRkZ4LPRPM,gpt-4o-mini-2024-07-18,2024-07-18,development
+recEAzhjx5tTO6J4Y,reclEeIaGfLjbIOym,GPT-5.6 Sol (max),2026-07-09,development
+recEIltmjAZrTv9AV,rec8CC7VC8oaaaBKA,GPT-5.4 mini (xhigh),2026-03-17,development
+recEbh51eMeYoHdBM,recJJf6onc8NJGTF5,GPT-5.5 (low),2026-04-23,development
+recEnsGLk49SyalhH,recixt0vNV9Apzf8a,Gemini 3.5 Flash-Lite (low),2026-07-21,development
+recFFGdQKhqjBw6qQ,recYBA9C6xW3lEnIK,o1 (high),2024-12-17,development
+recFkiaWanYCwb5LR,recyVOjWjKQJ5cH0u,Claude Sonnet 4.6 (high),2026-02-17,development
+recGsp3Yen3duq0b1,recGPKL4V0nddxn5O,GPT-5.4 nano (low),2026-03-17,development
+recHDuoY0YhaGDpOJ,recrer4Di9OWhEuRs,Claude Sonnet 5.5 (max),2026-09-28,test
+recIEMqBy9vmTeQb0,recR8Z7TMuR5RO54e,grok-4.20-0309-reasoning,2026-02-17,development
+recIwijXYcfPdHFoz,recoEKXj7C00KEjN0,Kimi K3 (low),2026-07-16,development
+recJ2OghLQl9541qh,reci1mDymI3PMXJWM,Gemini 3.5 Flash (low),2026-05-19,development
+recJpR6pRsl17zyCX,rec9Et4FMZyTWvH3F,Claude Fable 5 (low),2026-06-09,development
+recJtH2styvbKHL1f,rec9HTrex4YERYxsb,GPT-5.2 (medium),2025-12-11,development
+recJyuEOluFHqyYC0,recAS3ypU1hnGIJdS,Gemini 3.6 Flash (low),2026-07-21,development
+recKR5JvjVlSliStX,recVYEbmNYzRXWJfi,Claude Opus 4.7 (max),2026-04-16,development
+recKVfnusQjR9mNMg,recEJEIoGhguhDaCk,o4-mini (low),2025-04-16,development
+recKX0Tl9NMTZ96HN,recJJf6onc8NJGTF5,GPT-5.5 (no thinking),2026-04-23,development
+recLietC9hVjCSeDI,recnYhaWdeb6LSPdE,GPT-6 Sol (max),2026-09-22,test
+recLjAP8ypBtazdMV,recV9HY1KnktCbOPh,Claude Opus 5.5 (max),2026-09-22,test
+recLruGFQLSNojz5z,recc04Qlg90uX2QTk,GPT-5.4 (low),2026-03-05,development
+recMDAxbMIGuoFnD5,rec6mLX7ftFegjOBs,GPT-4.1,2025-04-14,development
+recMbzbL4JAKbW8m8,recixt0vNV9Apzf8a,Gemini 3.5 Flash-Lite (high),2026-07-21,development
+recMpK3w9WajBp6Pv,recn8phpf9MeZvDJ0,Claude Opus 5 (max),2026-07-24,development
+recMwN7mjTaywJOuZ,rec9HTrex4YERYxsb,GPT-5.2 (none),2025-12-11,development
+recNq2lRmDsGvnDVE,recc2MHDauwLSpiyv,Claude Opus 4.5 (59k thinking),2025-11-24,development
+recOpvyLvlE4i7946,recabTfFOP9EdKFX6,GPT-5.4 Pro (xhigh),2026-03-05,development
+recOtwzRzow176MhL,recMnxpsZMzmoecp3,GPT-5 nano (low),2025-08-07,development
+recPCVLcUmU0Zzfhm,recXSfiUEs16exaD2,Muse Spark 1.3 (max),2026-09-02,test
+recPIFOqcXZQli6aF,recc2MHDauwLSpiyv,Claude Opus 4.5 (32k thinking),2025-11-24,development
+recPKD3CWMNnyxB4K,recGDuESOxpemaa03,Claude Opus 4.8 (no thinking),2026-05-28,development
+recPwDE45ZRbt4SzH,recyVOjWjKQJ5cH0u,Claude Sonnet 4.6 (medium),2026-02-17,development
+recQPKHldrGNPXs62,recoAaNxSjTHpzZJl,GPT-5.6 Luna (max),2026-07-09,development
+recR3WUjapZvwXdhD,recVYEbmNYzRXWJfi,Claude Opus 4.7 (low),2026-04-16,development
+recRDPBl4JhzuaXtI,recu20uOoGcoCKdqQ,Gemini 3 Flash Preview (high),2025-12-17,development
+recRYTN8694WezieW,rec9HTrex4YERYxsb,GPT-5.2 (low),2025-12-11,development
+recS8vkwod3ErlxI6,recMnxpsZMzmoecp3,GPT-5 nano (high),2025-08-07,development
+recT9qsX29CNSwYnm,recvun5BslN93mFpI,Claude Sonnet 4.5 (32k thinking),2025-09-29,development
+recTvLeFUUR9LQOhC,reclEeIaGfLjbIOym,GPT-5.6 Sol (low),2026-07-09,development
+recU4mOj0AEqw2Pld,recoEKXj7C00KEjN0,Kimi K3 (high),2026-07-16,development
+recUANNV0sYyYYurH,recVYEbmNYzRXWJfi,Claude Opus 4.7 (xhigh),2026-04-16,development
+recUsyUf4z0cGASHM,rec8CC7VC8oaaaBKA,GPT-5.4 mini (none),2026-03-17,development
+recUu8dPPwXbz5Fc8,recaMAU34aZYZyR3h,Gemini 3.8 Flash (high),2026-09-02,test
+recVeTQuokogluoAA,recoAaNxSjTHpzZJl,GPT-5.6 Luna (none),2026-07-09,development
+recWxBpNLhmhkiEDQ,recARzZtGpfnYfO05,Qwen3.6 Plus (thinking),2026-03-31,development
+recXJISddQMPqbR7D,recDFOiAVbmIVfZmE,GPT-6 Luna (max),2026-09-22,test
+recXlubDzE2reapy7,reclXOKsCm5KtrjnN,o3-mini (high),2025-01-31,development
+recYFFeUdBGmmzUpz,reclW4gdxk5iSD6Ws,GPT-5.6 Terra (low),2026-07-09,development
+recYIO5nH8eZ9O3uK,rec8d4xY0qyvgMxuq,Kimi K2.7 Code,2026-06-12,development
+recYS2hC8w0pol4G2,recYBA9C6xW3lEnIK,o1 (medium),2024-12-17,development
+recYcAdqUgdpXSyTs,rec6P1wWjms6wMG0n,Muse Spark 1.2 (xhigh),2026-08-05,development
+recZ7cgCl5Dbk0QkC,recixt0vNV9Apzf8a,Gemini 3.5 Flash-Lite (minimal),2026-07-21,development
+recaJ00M5MTuBWpMF,recSuKyb96ePYhsDi,Claude Haiku 4.5 (32k thinking),2025-10-15,development
+recaWtoe2TjwTSYy4,recwkc9T4GmLCiGvf,Claude Sonnet 5 (max),2026-06-30,development
+recap0IsAkhPmaM7L,recdE3gPjD64fDm9F,GPT-5 (high),2025-08-07,development
+recb1E7rdH8TSOom9,recwkc9T4GmLCiGvf,Claude Sonnet 5 (xhigh),2026-06-30,development
+recb6vKOkIsXDgxjE,recArUYC99SthOVUR,Qwen3.8 Max (0902) (xhigh),2026-09-01,test
+recbMYQdL8TuZJLIs,recdE3gPjD64fDm9F,GPT-5 (medium),2025-08-07,development
+recbtDrvvNqaji4Gx,reclXOKsCm5KtrjnN,o3-mini (medium),2025-01-31,development
+reccZxegFKbqmWtbJ,recXyI3SJPqnfXtDz,Inkling (xhigh),2026-07-15,development
+reccy4or8L2h3jCYv,recC87OYOygnxh7qN,GLM-5.3-Flash (max),2026-08-20,test
+recf31vKTuPLEa3nV,recpvTp5KeSTIOdbL,Claude Haiku 5.5 (max),2026-10-07,test
+recf4AydevcI70R6j,reci1mDymI3PMXJWM,Gemini 3.5 Flash (minimal),2026-05-19,development
+recf8ZAJYeBqRgLY1,recEJEIoGhguhDaCk,o4-mini (medium),2025-04-16,development
+recfdSlGzDhaQ0OZY,recXB0KkRiRc6TdIj,GLM-4.7,2025-12-22,development
+recfvIFVIP2ie7LDJ,rec8nVZNNjVhfol4G,GPT-5.5 Pro (xhigh),2026-04-23,development
+recgUOOqhC7ja4AjH,reclEeIaGfLjbIOym,GPT-5.6 Sol (none),2026-07-09,development
+recgsnnmp0f2wgXCj,recNgSswCVWPTm9l3,GPT-4.1 nano,2025-04-14,development
+rech98JexfuJigwYQ,reciUTVcNPltfGS4n,Kimi K2.6,2026-04-20,development
+rechEn2RtTvjvHlVW,rec4UQmbgTBmn3lMS,GPT-4.1 mini,2025-04-14,development
+rechjrz9GCDcsEVEm,reclXOKsCm5KtrjnN,o3-mini-2025-01-31_low,2025-01-31,development
+rechwiXMFlmermyEw,rec15gEr9cKjgSfcC,GLM-5.3 (max),2026-08-14,development
+reci4CUE484pxrO9W,recISMJyxxqGNKAuC,Claude Fable 5.1 (max),2026-09-01,test
+reciBsqX0434ZIVzo,rec9Et4FMZyTWvH3F,Claude Fable 5 (max),2026-06-09,development
+recirjeGteMYDCAt1,reclW4gdxk5iSD6Ws,GPT-5.6 Terra (max),2026-07-09,development
+recjLKiTBetDsOWhI,recGDuESOxpemaa03,Claude Opus 4.8 (max),2026-05-28,development
+reckATy71vK9GjciU,recNLmnEa5DOUFlTv,Grok 4.7 (xhigh),2026-09-21,test
+recltb6QtjB377Y80,recKjgp4aC2XQxE6M,GLM-5.2 (low),2026-06-16,development
+recluOOvnpBctMC7T,recc04Qlg90uX2QTk,GPT-5.4 (xhigh),2026-03-05,development
+recmQ78z31GQXwv4H,recubvjlYYd67mCyK,GPT-5.1 (no thinking),2025-11-13,development
+recmcFHbj8LEWRvXB,recGPKL4V0nddxn5O,GPT-5.4 nano (high),2026-03-17,development
+recoOmI6UzUqoGSKR,recCtR8eunL3A82Ao,Claude Opus 4.6 (max),2026-02-05,development
+recoYPBxoA6hLxcmN,recGPKL4V0nddxn5O,GPT-5.4 nano (no thinking),2026-03-17,development
+recoadshy0cbQByuc,recKjgp4aC2XQxE6M,GLM-5.2 (max),2026-06-16,development
+recodqdqpxREFNytU,recRkQQ2rOP37YXOS,GPT-5 mini (medium),2025-08-07,development
+recom0bKwnINBuhxC,recM9EbretNZkAS8p,GLM-5.1,2026-04-07,development
+recowv01TUHk4zpvU,reckizdZt8UGmQY80,GPT-6.1 Sol (max),2026-09-29,test
+recp5nbr2MFqxWa1z,reclW4gdxk5iSD6Ws,GPT-5.6 Terra (none),2026-07-09,development
+recplN5S5rpuNyYMc,recxkTmuYcXCBm6Hj,Gemini 3.1 Pro Preview (high),2026-02-19,development
+recpz2VVR5P4tuJFE,recubvjlYYd67mCyK,GPT-5.1 (low),2025-11-13,development
+recqCAV3f8o5vr924,reci1mDymI3PMXJWM,Gemini 3.5 Flash (high),2026-05-19,development
+recqXGyPlW88dx082,recYBA9C6xW3lEnIK,o1 (low),2024-12-17,development
+recqYEO88PA49qTFs,recGxYDl8NsKvFb8N,GPT-6 Astra (max),2026-09-03,test
+recr3YX6NMfWdxzyd,recc04Qlg90uX2QTk,GPT-5.4 (medium),2026-03-05,development
+recr6St6sCsxfW7l8,recCxrUZTvS1dwJyv,Qwen3.6 Flash (thinking),2026-04-27,development
+recrVF3TGs5iuAPTz,recGDuESOxpemaa03,Claude Opus 4.8 (low),2026-05-28,development
+recs4vBrZdz3UL4Pm,recoMvC0g4F7tFIuu,GPT-4o (Aug 2024),2024-08-06,development
+recsOVPZqYnlVmGbz,recSuKyb96ePYhsDi,Claude Haiku 4.5 (59k thinking),2025-10-15,development
+recsoKbVGvKH5SYYV,recoAaNxSjTHpzZJl,GPT-5.6 Luna (low),2026-07-09,development
+recss76MXRvuHoZ9p,recubvjlYYd67mCyK,GPT-5.1 (high),2025-11-13,development
+rectOTHEEtiwKMWl4,recrqbqlcpyi5o3Wk,o3 (low),2025-04-16,development
+rectUAAmzvojk8ohO,recc2MHDauwLSpiyv,Claude Opus 4.5 (no thinking),2025-11-24,development
+recuTL4UWh1yjRnqI,reclEeIaGfLjbIOym,"GPT-5.6 Sol (pro, max)",2026-07-09,development
+recuUPoanIsfma9Ea,rec9Et4FMZyTWvH3F,Claude Fable 5 (high),2026-06-09,development
+recvoG6NT2VIlMwwb,reclEf6yOdAffYdo3,MiniMax M3 (thinking),2026-06-01,development
+recwjYDRYYB85Jfa4,recKjgp4aC2XQxE6M,GLM-5.2 (no thinking),2026-06-16,development
+recwmCyEQgDcLcVYq,recrqbqlcpyi5o3Wk,o3 (medium),2025-04-16,development
+recxzNKrKNHug9y5s,recn8phpf9MeZvDJ0,Claude Opus 5 (low),2026-07-24,development
+recyN8qtxWn1hlHaf,recpvTp5KeSTIOdbL,Claude Haiku 5.5 (low),2026-10-07,test
+recyWjIclicOwcp1m,recMnxpsZMzmoecp3,GPT-5 nano (low),2025-08-07,development
+recywsRDNXO2Oa0I6,recRkQQ2rOP37YXOS,GPT-5 mini (high),2025-08-07,development
+recyypCzCozPXim8K,recnluxWctfmgJyfY,GPT-5.2 Pro (xhigh),2025-12-11,development
+reczpc0ya00OdWVXq,recp2OFQKj3tRK5Kk,GPT-5 Pro (high),2025-10-07,development

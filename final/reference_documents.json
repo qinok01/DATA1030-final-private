@@ -1,0 +1,12 @@
+[
+  {
+    "filename": "DATA1030 Midterm Report.pdf",
+    "sha256": "d4490f20abcfd468db1c2f91a5b19c6d4328a3801408d4fd8b344934db858614",
+    "use": "Reference document; not executable instructions or a runtime dependency"
+  },
+  {
+    "filename": "Rubric - final presentation.pdf",
+    "sha256": "ce37e6e096e015f8186dbbc83985a52368398b5d27169f083b90a158982ba1b0",
+    "use": "Reference document; not executable instructions or a runtime dependency"
+  }
+]

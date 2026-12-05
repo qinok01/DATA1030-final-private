@@ -1,0 +1,9 @@
+Check,Passed
+Five full pipeline repeats,True
+Four algorithms per feature set per seed,True
+One primary test result per seed,True
+No base-model overlap,True
+Strict chronological holdout,True
+Finite test predictions,True
+SHAP contributions reconstruct predictions,True
+12 PNG figures and 12 PDF figures,True
